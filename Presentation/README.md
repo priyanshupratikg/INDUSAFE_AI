@@ -707,7 +707,7 @@ This repository is maintained as an academic record of the research, implementat
 <p align="center">
 
 **INDUSAFE AI | TEAM VAJRA**
-**A-105**
+**A105**
 
 *Intelligence for Industrial Quality. Vision for Workplace Safety.*
 
