@@ -1,6 +1,5 @@
 Here is the updated README:
 
-```markdown
 # INDUSAFE AI — Industrial Safety and Anomaly Detection
 
 INDUSAFE AI is a Team Vajra research prototype exploring computer-vision support for safer workplaces and improved industrial inspection. This repository brings together two complementary studies: **Study A** investigates visual anomaly detection for product quality inspection, while **Study B** explores personal protective equipment (PPE) detection and worker-level compliance estimates. A Streamlit demo and saved evaluation visuals are included for review.
@@ -38,7 +37,6 @@ The broader project vision includes risk assessment and AI-assisted decision sup
     ├── A-105_PPT_7thSem_MLPWP_MinorProject2A1.pdf
     ├── A_105_PPT_Minorproject.pptx
     └── README.md
-```
 
 ## Study A — Industrial anomaly detection with PaDiM
 
