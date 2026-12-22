@@ -71,7 +71,7 @@ To view them on GitHub, open the [`Deployment` folder](Deployment/) and select a
 - <img width="1919" height="915" alt="Screenshot 2026-12-20 135609" src="https://github.com/user-attachments/assets/05cfd183-3536-4223-90d2-6c2dbad638be" />
 
 - [Screenshot — 2026-12-20 13:56:15](Deployment/Screenshot%202026-12-20%20135615.png)
-<img width="1919" height="917" alt="Screenshot 2026-12-20 135615" src="https://github.com/user-attachments/assets/06e136c3-9080-4952-ba3b-66bd7bd4dbaf" />
+- <img width="1919" height="917" alt="Screenshot 2026-12-20 135615" src="https://github.com/user-attachments/assets/06e136c3-9080-4952-ba3b-66bd7bd4dbaf" />
 
 - [Screenshot — 2026-12-20 13:56:43](Deployment/Screenshot%202026-12-20%20135643.png)
 - <img width="1919" height="919" alt="Screenshot 2026-12-20 135643" src="https://github.com/user-attachments/assets/ec2e0a83-e211-46ba-b69e-accf05270940" />
