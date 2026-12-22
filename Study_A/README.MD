@@ -1,6 +1,6 @@
 # Study A – Industrial Anomaly Detection Using PaDiM
 
-**INDUSAFE AI | Team Vajra | Industrial Visual Inspection Research**
+**INDUSAFE AI | Team Vajra | Team No A105 | Industrial Visual Inspection Research**
 
 ---
 
