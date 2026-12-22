@@ -1,5 +1,3 @@
-Here is the updated README:
-
 # INDUSAFE AI — Industrial Safety and Anomaly Detection
 
 INDUSAFE AI is a Team Vajra research prototype exploring computer-vision support for safer workplaces and improved industrial inspection. This repository brings together two complementary studies: **Study A** investigates visual anomaly detection for product quality inspection, while **Study B** explores personal protective equipment (PPE) detection and worker-level compliance estimates. A Streamlit demo and saved evaluation visuals are included for review.
@@ -68,20 +66,10 @@ The PPE model detects helmets and vests. Worker detection uses a separate COCO-p
 To view them on GitHub, open the [`Deployment` folder](Deployment/) and select a PNG. GitHub displays an image preview; use the image's **Download** or **Raw** option to inspect it at full resolution. The timestamped screenshots are:
 
 - [Screenshot — 2026-12-20 13:56:09](Deployment/Screenshot%202026-12-20%20135609.png)
-- <img width="1919" height="915" alt="Screenshot 2026-12-20 135609" src="https://github.com/user-attachments/assets/0c0ded56-4046-4726-a39a-3d10a99a575f" />
-
 - [Screenshot — 2026-12-20 13:56:15](Deployment/Screenshot%202026-12-20%20135615.png)
-- <img width="1919" height="917" alt="Screenshot 2026-12-20 135615" src="https://github.com/user-attachments/assets/ad08282c-2295-49c8-b6f4-95f1d7ff0f12" />
-
 - [Screenshot — 2026-12-20 13:56:43](Deployment/Screenshot%202026-12-20%20135643.png)
-- <img width="1919" height="919" alt="Screenshot 2026-12-20 135643" src="https://github.com/user-attachments/assets/e60d038b-cf42-402c-87af-82588d9e4492" />
-
 - [Screenshot — 2026-12-20 13:57:09](Deployment/Screenshot%202026-12-20%20135709.png)
-- <img width="1919" height="917" alt="Screenshot 2026-12-20 135709" src="https://github.com/user-attachments/assets/af39f206-228d-443c-8a36-e948a1522358" />
-
 - [Screenshot — 2026-12-20 13:57:13](Deployment/Screenshot%202026-12-20%20135713.png)
-- <img width="1919" height="918" alt="Screenshot 2026-12-20 135713" src="https://github.com/user-attachments/assets/0805a811-1889-4b1b-93d8-30dfad63c3b0" />
-
 
 The [`Deployment/visualizations/`](Deployment/visualizations/) folder contains the supporting analysis images. Start with `audit_overview.png`, `split_samples.png`, and `background_samples.png` for data/split context; compare `training_baseline_yolov8s_640.png` with `training_improved_yolov8s_960.png` for training curves; use `robustness_degradation.png` for perturbation results; and review the `error_test_*.png` and `error_val_*.png` files for example false negatives and false positives. `inference_demo.png` shows an inference example.
 
