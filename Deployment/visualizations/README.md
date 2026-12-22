@@ -355,7 +355,6 @@ By documenting training behaviour, dataset characteristics, inference demonstrat
 
 The visualisations also provide a foundation for future improvements towards an intelligent industrial safety monitoring framework.
 
-# INDUSAFE AI – Comprehensive YOLOv8s Visualisation and Experimental Analysis
 
 ## 15. Experimental Documentation Methodology
 
