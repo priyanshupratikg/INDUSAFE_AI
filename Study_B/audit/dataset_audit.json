@@ -1,0 +1,24 @@
+{
+  "dataset_root": "/kaggle/input/datasets/maryamborzoo/safety-helmet-and-vest",
+  "names": {
+    "0": "helmet",
+    "1": "vest"
+  },
+  "n_images": 1754,
+  "box_counts": {
+    "helmet": 3744,
+    "vest": 1662
+  },
+  "label_status": {
+    "ok": 1398,
+    "empty": 355,
+    "missing": 1
+  },
+  "orphans": [
+    "/kaggle/input/datasets/maryamborzoo/safety-helmet-and-vest/labels/labels/IMG_0871_MOV-39_jpg.rf.9013bcce27be6b356fa3579d13b2b05e.txt",
+    "/kaggle/input/datasets/maryamborzoo/safety-helmet-and-vest/labels/labels/IMG_3103_mp4-10_jpg.rf.4477271ef0647c38b45c2c6ea4c30125.txt"
+  ],
+  "exact_dup_extra": 0,
+  "near_dup_pairs": 25,
+  "n_groups": 1734
+}
