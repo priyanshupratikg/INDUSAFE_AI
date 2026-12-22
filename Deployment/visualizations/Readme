@@ -95,7 +95,7 @@ Both test and validation error visualisations are included.
 
 False negatives occur when an actual object is present but the model fails to detect it.
 
-| File                        |Description |
+| File | Description |
 |---|---|
 | error_test_FN_missed.png | Missed detections in test data |
 | error_test_FN_wrong_class.png | Actual objects incorrectly classified or missed |
