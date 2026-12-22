@@ -1,0 +1,27 @@
+{
+  "name": "improved_yolov8s_960",
+  "weights": "yolov8s.pt",
+  "args": {
+    "data": "/kaggle/working/prepared_data/data.yaml",
+    "epochs": 100,
+    "patience": 25,
+    "imgsz": 960,
+    "batch": 8,
+    "device": 0,
+    "seed": 42,
+    "deterministic": true,
+    "amp": true,
+    "workers": 4,
+    "cos_lr": true,
+    "project": "/kaggle/working/experiments/runs",
+    "name": "improved_yolov8s_960",
+    "exist_ok": true,
+    "save_period": 5,
+    "plots": true,
+    "pretrained": true,
+    "close_mosaic": 10,
+    "val": true
+  },
+  "ultralytics": "8.4.236",
+  "torch": "2.11.0+cu130"
+}
